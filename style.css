@@ -1,0 +1,381 @@
+
+/* USTAWIENIA GLOBALNE */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #e9e3d8;
+    color: #25251f;
+    font-family: Arial, sans-serif;
+}
+
+/* NAWIGACJA */
+
+header {
+    height: 85px;
+    padding: 0 8%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: #24251f;
+    color: #eee5d7;
+}
+
+.logo {
+    font-size: 23px;
+    font-weight: bold;
+    letter-spacing: 3px;
+}
+
+.logo span {
+    color: #c29b65;
+}
+
+nav {
+    display: flex;
+    gap: 35px;
+}
+
+nav a {
+    color: #e9e3d8;
+    text-decoration: none;
+    font-size: 13px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #c29b65;
+}
+
+/* SEKCJA GŁÓWNA */
+
+.hero {
+    min-height: 610px;
+    background-color: #24251f;
+    color: #eee5d7;
+    display: flex;
+    align-items: center;
+    padding: 70px 8%;
+    position: relative;
+    overflow: hidden;
+}
+
+.hero-content {
+    width: 52%;
+    z-index: 2;
+}
+
+.subtitle {
+    color: #b99565;
+    font-size: 12px;
+    letter-spacing: 4px;
+    font-weight: bold;
+    margin-bottom: 25px;
+}
+
+.hero h1 {
+    font-family: Georgia, serif;
+    font-size: clamp(48px, 6vw, 82px);
+    line-height: 1.05;
+    font-weight: normal;
+    margin-bottom: 30px;
+}
+
+.hero h1 span {
+    color: #c29b65;
+    font-style: italic;
+}
+
+.description {
+    color: #c4bdae;
+    max-width: 470px;
+    line-height: 1.8;
+    font-size: 15px;
+    margin-bottom: 35px;
+}
+
+.button {
+    display: inline-block;
+    background-color: #c29b65;
+    color: #24251f;
+    padding: 17px 27px;
+    text-decoration: none;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    transition: 0.3s;
+}
+
+.button:hover {
+    background-color: #e9e3d8;
+    transform: translateY(-3px);
+}
+
+.hero-image {
+    width: 48%;
+    height: 430px;
+}
+
+.hero-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    filter: sepia(25%) brightness(75%);
+}
+
+.hero-number {
+    position: absolute;
+    bottom: 30px;
+    right: 8%;
+    color: #c29b65;
+    font-size: 13px;
+    letter-spacing: 3px;
+}
+
+/* WPROWADZENIE */
+
+.intro {
+    text-align: center;
+    padding: 110px 20px;
+    max-width: 850px;
+    margin: auto;
+}
+
+.intro h2,
+.timeline h2 {
+    font-family: Georgia, serif;
+    font-size: 48px;
+    font-weight: normal;
+    margin-bottom: 25px;
+}
+
+.intro > p:last-child {
+    color: #686258;
+    line-height: 1.9;
+    font-size: 16px;
+}
+
+/* KAFELKI */
+
+.stages {
+    background-color: #ded6c8;
+    padding: 90px 8%;
+}
+
+.section-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: end;
+    margin-bottom: 45px;
+}
+
+.section-heading h2 {
+    font-family: Georgia, serif;
+    font-size: 46px;
+    font-weight: normal;
+}
+
+.section-heading > p {
+    color: #71695d;
+    font-size: 14px;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.card {
+    background-color: #f0eade;
+    overflow: hidden;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 30px #00000018;
+}
+
+.card img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+    filter: sepia(20%);
+}
+
+.card-content {
+    padding: 30px;
+}
+
+.card-content span {
+    color: #a17d4e;
+    font-size: 11px;
+    letter-spacing: 2px;
+}
+
+.card-content h3 {
+    font-family: Georgia, serif;
+    font-size: 26px;
+    font-weight: normal;
+    margin: 18px 0;
+}
+
+.card-content p {
+    color: #70685c;
+    font-size: 14px;
+    line-height: 1.7;
+    margin-bottom: 25px;
+}
+
+.card-content a {
+    color: #87663e;
+    text-decoration: none;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.card-content a:hover {
+    color: #24251f;
+}
+
+/* OŚ CZASU */
+
+.timeline {
+    background-color: #24251f;
+    color: #eee5d7;
+    padding: 100px 8%;
+    text-align: center;
+}
+
+.timeline-items {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+    margin-top: 65px;
+    text-align: left;
+}
+
+.time-item {
+    border-top: 2px solid #b99565;
+    padding-top: 25px;
+}
+
+.time-item span {
+    color: #c29b65;
+    font-size: 12px;
+}
+
+.time-item h3 {
+    font-family: Georgia, serif;
+    font-size: 23px;
+    font-weight: normal;
+    margin: 15px 0;
+}
+
+.time-item p {
+    color: #bcb4a7;
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+/* STOPKA */
+
+footer {
+    background-color: #191a16;
+    color: #e9e3d8;
+    padding: 45px 8%;
+    text-align: center;
+}
+
+footer .logo {
+    margin-bottom: 15px;
+}
+
+footer p {
+    color: #aaa295;
+    font-size: 13px;
+    margin-top: 10px;
+}
+
+footer .copyright {
+    font-size: 11px;
+    color: #777166;
+    margin-top: 25px;
+}
+
+/* RESPONSYWNOŚĆ */
+
+@media (max-width: 850px) {
+
+    header {
+        height: auto;
+        padding: 25px 5%;
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    nav {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 18px;
+    }
+
+    .hero {
+        flex-direction: column;
+        padding: 65px 7%;
+    }
+
+    .hero-content,
+    .hero-image {
+        width: 100%;
+    }
+
+    .hero-image {
+        margin-top: 40px;
+        height: 300px;
+    }
+
+    .cards {
+        grid-template-columns: 1fr;
+    }
+
+    .section-heading {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 15px;
+    }
+
+    .timeline-items {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 500px) {
+
+    .hero h1 {
+        font-size: 48px;
+    }
+
+    .intro h2,
+    .timeline h2 {
+        font-size: 36px;
+    }
+
+    .timeline-items {
+        grid-template-columns: 1fr;
+    }
+
+    .section-heading h2 {
+        font-size: 36px;
+    }
+}
