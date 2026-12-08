@@ -1,1 +1,362 @@
+/* Ustawienia całej strony */
+
+* {
+box-sizing: border-box;
+}
+
+body {
+margin: 0;
+font-family: Arial, sans-serif;
+background-color: #f5f0e9;
+color: #20241f;
+}
+
+h1, h2, h3, p {
+margin: 0;
+}
+
+a {
+text-decoration: none;
+color: inherit;
+}
+
+
+/* Menu nawigacyjne */
+
+header {
+background-color: #20271e;
+color: white;
+padding: 20px 5%;
+display: flex;
+justify-content: space-between;
+align-items: center;
+}
+
+.logo {
+display: flex;
+align-items: center;
+gap: 15px;
+font-size: 22px;
+font-weight: bold;
+}
+
+.logo img {
+width: 55px;
+}
+
+nav {
+display: flex;
+gap: 30px;
+}
+
+nav a {
+font-size: 15px;
+padding: 8px 0;
+}
+
+nav a:hover {
+border-bottom: 2px solid white;
+}
+
+
+/* Główna sekcja ze zdjęciem */
+
+.hero {
+background-image: url("img/hero.jpg");
+background-size: cover;
+background-position: center;
+min-height: 650px;
+display: flex;
+align-items: center;
+padding: 80px 5%;
+color: white;
+}
+
+.hero-tekst {
+max-width: 550px;
+}
+
+.hero h1 {
+font-size: 85px;
+line-height: 1;
+margin-top: 25px;
+margin-bottom: 30px;
+}
+
+.hero p {
+font-size: 20px;
+line-height: 1.5;
+}
+
+.przycisk {
+display: inline-block;
+background-color: #e8d2b4;
+color: #20241f;
+padding: 17px 30px;
+border-radius: 30px;
+margin-top: 30px;
+font-size: 18px;
+}
+
+.przycisk:hover {
+background-color: white;
+}
+
+
+/* Sekcja trzech rozdziałów */
+
+.rozdzialy {
+padding: 90px 5%;
+}
+
+.podtytul {
+text-align: center;
+font-size: 14px;
+letter-spacing: 3px;
+margin-bottom: 15px;
+}
+
+.rozdzialy h2 {
+font-family: Georgia, serif;
+font-size: 44px;
+text-align: center;
+margin-bottom: 45px;
+}
+
+.karty {
+display: flex;
+gap: 25px;
+}
+
+.karta {
+width: 33.33%;
+background-color: #ebe2d5;
+border-radius: 12px;
+overflow: hidden;
+}
+
+.karta img {
+width: 100%;
+height: 280px;
+object-fit: cover;
+display: block;
+}
+
+.karta-tekst {
+padding: 25px;
+}
+
+.karta h3 {
+font-size: 25px;
+margin-bottom: 12px;
+}
+
+.karta .data {
+font-size: 14px;
+color: #666b5c;
+font-weight: bold;
+margin-bottom: 15px;
+}
+
+.karta p {
+font-size: 16px;
+line-height: 1.6;
+}
+
+.karta a {
+display: block;
+width: 45px;
+height: 45px;
+border: 1px solid #20241f;
+border-radius: 50%;
+text-align: center;
+line-height: 43px;
+font-size: 25px;
+margin-top: 20px;
+margin-left: auto;
+}
+
+.karta a:hover {
+background-color: #20271e;
+color: white;
+}
+
+
+/* Oś czasu ewolucji */
+
+.ewolucja {
+background-color: #eee8df;
+padding: 80px 5%;
+}
+
+.ewolucja h2 {
+font-family: Georgia, serif;
+font-size: 40px;
+margin-bottom: 45px;
+}
+
+.os-czasu {
+display: flex;
+}
+
+.etap {
+width: 16.66%;
+text-align: center;
+}
+
+.etap img {
+width: 100%;
+max-width: 150px;
+height: 130px;
+object-fit: contain;
+margin-bottom: 20px;
+}
+
+.punkt {
+width: 100%;
+height: 2px;
+background-color: #394536;
+margin-bottom: 25px;
+position: relative;
+}
+
+.punkt::after {
+content: "";
+width: 14px;
+height: 14px;
+background-color: #394536;
+border-radius: 50%;
+position: absolute;
+top: -6px;
+left: 50%;
+margin-left: -7px;
+}
+
+.etap h3 {
+font-size: 18px;
+margin-bottom: 8px;
+}
+
+.etap p {
+font-size: 14px;
+line-height: 1.5;
+padding: 0 10px;
+}
+
+.informacja {
+text-align: center;
+color: #62675d;
+font-size: 14px;
+margin-top: 40px;
+}
+
+
+/* Ostatnia sekcja */
+
+.podsumowanie {
+display: flex;
+background-color: #20271e;
+color: white;
+align-items: center;
+}
+
+.podsumowanie img {
+width: 50%;
+height: 380px;
+object-fit: cover;
+}
+
+.podsumowanie-tekst {
+width: 50%;
+padding: 60px;
+}
+
+.podsumowanie h2 {
+font-family: Georgia, serif;
+font-size: 40px;
+margin-bottom: 25px;
+}
+
+.podsumowanie p {
+font-size: 19px;
+line-height: 1.7;
+}
+
+
+/* Stopka */
+
+footer {
+background-color: #151a14;
+color: white;
+display: flex;
+justify-content: space-between;
+padding: 25px 5%;
+font-size: 14px;
+}
+
+
+/* Dopasowanie strony do telefonu */
+
+@media (max-width: 800px) {
+
+header {
+flex-direction: column;
+gap: 20px;
+}
+
+nav {
+flex-wrap: wrap;
+justify-content: center;
+gap: 15px;
+}
+
+.hero {
+min-height: 500px;
+}
+
+.hero h1 {
+font-size: 50px;
+}
+
+.rozdzialy h2 {
+font-size: 32px;
+}
+
+.karty {
+flex-direction: column;
+}
+
+.karta {
+width: 100%;
+}
+
+.os-czasu {
+flex-wrap: wrap;
+gap: 30px 0;
+}
+
+.etap {
+width: 50%;
+}
+
+.podsumowanie {
+flex-direction: column;
+}
+
+.podsumowanie img {
+width: 100%;
+height: 250px;
+}
+
+.podsumowanie-tekst {
+width: 100%;
+padding: 30px;
+}
+
+footer {
+flex-direction: column;
+gap: 15px;
+text-align: center;
+}
+}
 
