@@ -124,15 +124,17 @@ margin-bottom: 45px;
 }
 
 .karty {
-display: flex;
-gap: 25px;
+    display: flex;
+    gap: 25px;
+    width: 100%;
 }
 
 .karta {
-width: 33.33%;
-background-color: #ebe2d5;
-border-radius: 12px;
-overflow: hidden;
+    flex: 1;
+    min-width: 0;
+    background-color: #ebe2d5;
+    border-radius: 12px;
+    overflow: hidden;
 }
 
 .karta img {
@@ -196,12 +198,14 @@ margin-bottom: 45px;
 }
 
 .os-czasu {
-display: flex;
+    display: flex;
+    width: 100%;
 }
 
 .etap {
-width: 16.66%;
-text-align: center;
+    flex: 1;
+    min-width: 0;
+    text-align: center;
 }
 
 .etap img {
@@ -360,3 +364,44 @@ text-align: center;
 }
 }
 
+/* Poprawki dopasowania strony */
+
+img {
+    max-width: 100%;
+}
+
+body {
+    width: 100%;
+    overflow-x: hidden;
+}
+
+@media (max-width: 800px) {
+    .karty {
+        flex-direction: column;
+    }
+
+    .karta {
+        width: 100%;
+    }
+
+    .etap {
+        width: 50%;
+        flex: 0 0 50%;
+    }
+}
+
+@media (max-width: 500px) {
+    .hero h1 {
+        font-size: 42px;
+    }
+
+    .etap {
+        width: 100%;
+        flex: 0 0 100%;
+    }
+
+    nav {
+        flex-direction: column;
+        align-items: center;
+    }
+}
