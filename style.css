@@ -62,7 +62,7 @@ border-bottom: 2px solid white;
 /* Główna sekcja ze zdjęciem */
 
 .hero {
-background-image: url("img/hero.jpg");
+background-image: url("img/hero.png");
 background-size: cover;
 background-position: center;
 min-height: 650px;
