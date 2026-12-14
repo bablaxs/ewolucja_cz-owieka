@@ -1,1 +1,212 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Człowiek współczesny – Ewolucja człowieka</title>
+    <!-- Czcionki dopasowane do stylu strony głównej -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
 
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f7f4ef; /* Jasne, kremowe tło ze strony głównej */
+            color: #1f1e1c;
+            line-height: 1.6;
+        }
+
+        /* GÓRNY PASEK NAWIGACJI */
+        header {
+            background-color: #1e211d;
+            color: #ffffff;
+            padding: 18px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-weight: 700;
+            font-size: 1.1rem;
+            text-decoration: none;
+            color: #ffffff;
+        }
+
+        nav a {
+            color: #d6d3cd;
+            text-decoration: none;
+            margin-left: 25px;
+            font-size: 0.9rem;
+            transition: color 0.2s;
+        }
+
+        nav a:hover, nav a.active {
+            color: #ffffff;
+            font-weight: 500;
+        }
+
+        /* BANER PODSTRONY (HERO) */
+        .sub-hero {
+            background: linear-gradient(to right, rgba(20, 22, 19, 0.85), rgba(20, 22, 19, 0.4)), 
+                        url('twoje-zdjecie-homo-sapiens.jpg') center/cover no-repeat;
+            background-color: #2c302b; /* Kolor zastępczy, zanim dodasz zdjęcie */
+            color: #ffffff;
+            padding: 80px 8%;
+        }
+
+        .sub-hero .subtitle {
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            font-size: 0.8rem;
+            color: #d8c3a5;
+            margin-bottom: 10px;
+        }
+
+        .sub-hero h1 {
+            font-size: 3rem;
+            margin-bottom: 15px;
+        }
+
+        .sub-hero p {
+            max-width: 600px;
+            color: #e5e2dc;
+            font-size: 1.05rem;
+        }
+
+        /* GŁÓWNA TREŚĆ PODSTRONY */
+        .container {
+            max-width: 1100px;
+            margin: 60px auto;
+            padding: 0 20px;
+        }
+
+        .section-header {
+            text-align: center;
+            margin-bottom: 50px;
+        }
+
+        .section-header span {
+            font-size: 0.75rem;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            color: #6e6a63;
+        }
+
+        .section-header h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: 2.2rem;
+            margin-top: 8px;
+        }
+
+        /* KARTY Z INFORMACJAMI (W STYLU 3 KART ZE STRONY GŁÓWNEJ) */
+        .cards-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 25px;
+            margin-bottom: 60px;
+        }
+
+        .card {
+            background-color: #ebe5dc; /* Beżowe tło kart ze strony głównej */
+            border-radius: 12px;
+            padding: 30px;
+            transition: transform 0.2s;
+        }
+
+        .card:hover {
+            transform: translateY(-4px);
+        }
+
+        .card h3 {
+            font-size: 1.3rem;
+            margin-bottom: 8px;
+        }
+
+        .card .date {
+            font-size: 0.85rem;
+            color: #6e6a63;
+            margin-bottom: 15px;
+            display: block;
+        }
+
+        /* SEKCJA OPISOWA Z OBRAZKIEM */
+        .content-box {
+            background-color: #ebe5dc;
+            border-radius: 12px;
+            padding: 40px;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 30px;
+            align-items: center;
+        }
+
+        .content-text {
+            flex: 1 1 400px;
+        }
+
+        .content-text h3 {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.8rem;
+            margin-bottom: 15px;
+        }
+
+        .content-text p {
+            margin-bottom: 15px;
+            color: #3a3834;
+        }
+
+        /* PRZYCISK POWROTU (W STYLU PRZYCISKU ZE STRONY GŁÓWNEJ) */
+        .btn {
+            display: inline-block;
+            background-color: #d8c3a5;
+            color: #1f1e1c;
+            padding: 12px 24px;
+            border-radius: 25px;
+            text-decoration: none;
+            font-weight: 500;
+            font-size: 0.9rem;
+            margin-top: 10px;
+            transition: background-color 0.2s;
+        }
+
+        .btn:hover {
+            background-color: #cbb28e;
+        }
+
+        /* STOPKA */
+        footer {
+            background-color: #1e211d;
+            color: #9e9b95;
+            text-align: center;
+            padding: 25px;
+            font-size: 0.85rem;
+            margin-top: 80px;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- NAWIGACJA -->
+    <header>
+        <a href="index.html" class="logo">Ewolucja człowieka</a>
+        <nav>
+            <a href="index.html">Strona główna</a>
+            <a href="wczesni-przodkowie.html">Wcześni przodkowie</a>
+            <a href="rozwoj-czlowieka.html">Rozwój człowieka</a>
+            <a href="czlowiek-wspolczesny.html" class="active">Człowiek współczesny</a>
+        </nav>
+    </header>
+
+    <!-- BANER GÓRNY -->
+    <section class="sub-hero">
+        <div class="subtitle">300 tys. lat temu – dziś</div>
+        <h1>Człowiek współczesny</h1>
+        <p>Homo sapiens – jedyny przetrwały gatunek z rodzaju Homo, twórca zaawansowanej kultury, języka, sztuki i nowoczesnej cywilizacji.</p>
+    </section>
+
+    <!-- TRE
