@@ -62,14 +62,15 @@ border-bottom: 2px solid white;
 /* Główna sekcja ze zdjęciem */
 
 .hero {
-background-image: url("img/hero.png");
-background-size: cover;
-background-position: center;
-min-height: 650px;
-display: flex;
-align-items: center;
-padding: 80px 5%;
-color: white;
+    background-image: url("img/hero.png");
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+    background-position: center;
+    min-height: 650px;
+    display: flex;
+    align-items: center;
+    padding: 80px 5%;
+    color: white;
 }
 
 .hero-tekst {
