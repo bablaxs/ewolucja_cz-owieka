@@ -1,1 +1,777 @@
 
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Wcześni przodkowie człowieka</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<style>
+    /*  */
+/* Wcześni przodkowie */
+/* PODSTRONA PRZODWKOIE CSS */
+/* 1 KAFELEK */
+/*  */
+
+.przodkowie-intro {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    padding: 60px 10%;
+}
+
+.przodkowie-intro-tekst {
+    flex: 1;
+}
+
+.przodkowie-intro-tekst h1 {
+    font-size: 55px;
+}
+
+.przodkowie-intro-zdjecie {
+    flex: 1;
+}
+
+.przodkowie-intro-zdjecie img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+/* WPROWADZENIE */
+
+.przodkowie-wprowadzenie {
+    display: flex;
+    gap: 30px;
+    padding: 60px 15%;
+    background: #f0ece4;
+}
+
+.przodkowie-numer {
+    font-size: 60px;
+    color: #a17d55;
+}
+
+.przodkowie-wprowadzenie-tekst h2 {
+    margin-bottom: 20px;
+}
+
+
+/* GATUNKI */
+
+.przodkowie-gatunki {
+    padding: 60px 10%;
+}
+
+.przodkowie-gatunki-naglowek {
+    margin-bottom: 40px;
+}
+
+.przodek-blok {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    margin-bottom: 60px;
+}
+
+.przodek-zdjecie,
+.przodek-opis {
+    width: 50%;
+}
+
+.przodek-zdjecie img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+.odwrocony {
+    flex-direction: row-reverse;
+}
+
+.przodek-opis h3 {
+    font-size: 27px;
+    margin: 15px 0;
+}
+
+.przodek-opis p {
+    line-height: 1.7;
+}
+
+.przodek-data {
+    color: #a17d55;
+    font-size: 13px;
+}
+
+
+/* DWUNOŻNOŚĆ */
+
+.przodkowie-dwunoznosc {
+    display: flex;
+    background: #292923;
+    color: white;
+}
+
+.przodkowie-dwunoznosc-zdjecie,
+.przodkowie-dwunoznosc-tekst {
+    width: 50%;
+}
+
+.przodkowie-dwunoznosc-zdjecie img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.przodkowie-dwunoznosc-tekst {
+    padding: 50px;
+}
+
+.przodkowie-dwunoznosc-tekst h2 {
+    font-size: 32px;
+    margin: 20px 0;
+}
+
+.przodkowie-dwunoznosc-tekst p {
+    line-height: 1.7;
+}
+
+.przodkowie-cytat {
+    margin-top: 25px;
+    padding: 15px;
+    border-left: 3px solid #b18b5e;
+}
+
+
+/* AUSTRALOPITEKI */
+
+.przodkowie-australopiteki {
+    padding: 60px 10%;
+}
+
+.australopiteki-uklad {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    margin-top: 30px;
+}
+
+.australopiteki-zdjecie,
+.australopiteki-tekst {
+    width: 50%;
+}
+
+.australopiteki-zdjecie img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+.australopiteki-fakty {
+    display: flex;
+    gap: 20px;
+    margin-top: 35px;
+}
+
+.fakt {
+    flex: 1;
+    padding: 20px;
+    background: #f0ece4;
+    border-radius: 8px;
+}
+
+.fakt span {
+    font-size: 25px;
+    color: #a17d55;
+}
+
+.fakt h3 {
+    margin: 10px 0;
+}
+
+
+/* LUCY */
+
+.przodkowie-lucy {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    padding: 60px 10%;
+    background: #eee9df;
+}
+
+.lucy-zdjecie,
+.lucy-tekst {
+    width: 50%;
+}
+
+.lucy-zdjecie img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+.lucy-tekst h2 {
+    font-size: 35px;
+    margin: 20px 0;
+}
+
+.lucy-informacja {
+    margin-top: 25px;
+    padding-top: 15px;
+    border-top: 1px solid #b9aa96;
+}
+
+.lucy-informacja strong {
+    display: block;
+    font-size: 35px;
+    color: #a17d55;
+}
+
+
+/* ŻYCIE CODZIENNE */
+
+.przodkowie-zycie {
+    padding: 60px 10%;
+}
+
+.przodkowie-zycie-naglowek {
+    margin-bottom: 35px;
+}
+
+.zycie-elementy {
+    display: flex;
+    gap: 20px;
+}
+
+.zycie-element {
+    flex: 1;
+    background: #f0ece4;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.zycie-element img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.zycie-element div {
+    padding: 20px;
+}
+
+.zycie-element h3 {
+    margin-bottom: 10px;
+}
+
+
+/* CIEKAWOSTKA */
+
+.przodkowie-ciekawostka {
+    display: flex;
+    gap: 30px;
+    align-items: center;
+    padding: 50px 15%;
+    background: #292923;
+    color: white;
+}
+
+.ciekawostka-numer {
+    font-size: 60px;
+    color: #c4a276;
+}
+
+
+/* ZAKOŃCZENIE */
+
+.przodkowie-koniec {
+    text-align: center;
+    padding: 70px 15%;
+}
+
+.przodkowie-koniec h2 {
+    font-size: 35px;
+    margin: 20px 0;
+}
+
+.przodkowie-koniec p {
+    line-height: 1.7;
+    margin-bottom: 25px;
+}
+
+
+/* TELEFONY */
+
+@media (max-width: 700px) {
+
+    .przodkowie-intro,
+    .przodek-blok,
+    .przodkowie-dwunoznosc,
+    .australopiteki-uklad,
+    .przodkowie-lucy {
+        flex-direction: column;
+    }
+
+    .przodek-zdjecie,
+    .przodek-opis,
+    .australopiteki-zdjecie,
+    .australopiteki-tekst,
+    .lucy-zdjecie,
+    .lucy-tekst,
+    .przodkowie-dwunoznosc-zdjecie,
+    .przodkowie-dwunoznosc-tekst {
+        width: 100%;
+    }
+
+    .australopiteki-fakty,
+    .zycie-elementy {
+        flex-direction: column;
+    }
+
+    .przodkowie-dwunoznosc-zdjecie img {
+        height: 250px;
+    }
+
+}
+
+</style>
+<body>
+
+<!-- MENU -->
+
+<header>
+    <div class="logo">
+        <span>Ewolucja człowieka</span>
+    </div>
+
+    <nav>
+        <a href="index.html">Strona główna</a>
+        <a href="przodkowie.html">Wcześni przodkowie</a>
+        <a href="rozwoj.html">Rozwój człowieka</a>
+        <a href="wspolczesnosc.html">Człowiek współczesny</a>
+    </nav>
+</header>
+
+
+<!-- NAGŁÓWEK ROZDZIAŁU -->
+
+<section class="przodkowie-intro">
+
+    <div class="przodkowie-intro-tekst">
+
+        <p class="podtytul">ROZDZIAŁ 01 / HISTORIA NASZYCH POCZĄTKÓW</p>
+
+        <h1>Wcześni<br>przodkowie<br>człowieka</h1>
+
+        <p>
+            Miliony lat ewolucji, pierwsze oznaki
+            dwunożności i organizmy, które zapoczątkowały
+            niezwykłą historię naszego gatunku.
+        </p>
+
+    </div>
+
+    <div class="przodkowie-intro-zdjecie">
+
+        <img src="img/przodkowie.png"
+        alt="Rekonstrukcja wczesnego przodka człowieka">
+
+        <span>AFRYKA • OKOŁO 7 MILIONÓW LAT TEMU</span>
+
+    </div>
+
+</section>
+
+
+<!-- WPROWADZENIE -->
+
+<section class="przodkowie-wprowadzenie">
+
+    <div class="przodkowie-numer">01</div>
+
+    <div class="przodkowie-wprowadzenie-tekst">
+
+        <p class="podtytul">POCZĄTEK NASZEJ HISTORII</p>
+
+        <h2>Wszystko zaczęło się w Afryce</h2>
+
+        <p>
+            Historia ewolucji człowieka rozpoczęła się
+            miliony lat temu. Na terenach Afryki żyły
+            organizmy, które posiadały cechy zarówno
+            małp człekokształtnych, jak i późniejszych
+            przedstawicieli linii ewolucyjnej człowieka.
+        </p>
+
+        <p>
+            Z biegiem czasu pojawiały się nowe
+            przystosowania. Zmieniała się budowa
+            szkieletu, sposób poruszania i zdolność
+            przystosowania do różnych środowisk.
+        </p>
+
+    </div>
+
+</section>
+
+
+<!-- NAJDAWNIEJSI PRZODKOWIE -->
+
+<section class="przodkowie-gatunki">
+
+    <div class="przodkowie-gatunki-naglowek">
+
+        <div>
+            <p class="podtytul">PIERWSI PRZEDSTAWICIELE</p>
+            <h2>Najdawniejsi przodkowie</h2>
+        </div>
+
+        <p>
+            Poznaj wybrane gatunki, które pomagają
+            naukowcom odtworzyć początki ewolucji człowieka.
+        </p>
+
+    </div>
+
+
+    <div class="przodek-blok">
+
+        <div class="przodek-zdjecie">
+            <img src="img/sahelanthropus.jpg"
+            alt="Rekonstrukcja Sahelanthropus tchadensis">
+        </div>
+
+        <div class="przodek-opis">
+
+            <span class="przodek-data">OKOŁO 7 MLN LAT TEMU</span>
+
+            <h3>Sahelanthropus tchadensis</h3>
+
+            <p>
+                Jeden z najstarszych znanych przedstawicieli
+                linii ewolucyjnej człowieka. Jego szczątki
+                odkryto na terenie dzisiejszego Czadu.
+            </p>
+
+            <p>
+                Miał niewielki mózg i stosunkowo małą twarz.
+                Budowa czaszki, w tym położenie otworu
+                wielkiego, sugeruje możliwość przyjmowania
+                wyprostowanej postawy.
+            </p>
+
+        </div>
+
+    </div>
+
+
+    <div class="przodek-blok odwrocony">
+
+        <div class="przodek-zdjecie">
+            <img src="img/ardipithecus.jpg"
+            alt="Rekonstrukcja Ardipithecus ramidus">
+        </div>
+
+        <div class="przodek-opis">
+
+            <span class="przodek-data">OKOŁO 4,4 MLN LAT TEMU</span>
+
+            <h3>Ardipithecus ramidus</h3>
+
+            <p>
+                Żył w środowisku leśnym. Potrafił poruszać
+                się po drzewach, ale wykazywał również
+                przystosowania do chodzenia na dwóch nogach.
+            </p>
+
+            <p>
+                Jego budowa pokazuje, że przejście
+                do dwunożności było stopniowym procesem,
+                a nie nagłą zmianą.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- DWUNOŻNOŚĆ -->
+
+<section class="przodkowie-dwunoznosc">
+
+    <div class="przodkowie-dwunoznosc-zdjecie">
+
+        <img src="img/dwunoznosc.jpg"
+        alt="Rekonstrukcja wczesnego hominina">
+
+    </div>
+
+    <div class="przodkowie-dwunoznosc-tekst">
+
+        <p class="podtytul">PRZEŁOMOWA ZMIANA</p>
+
+        <h2>Nowy sposób poruszania się</h2>
+
+        <p>
+            Jedną z najważniejszych cech ewolucji człowieka
+            było stopniowe rozwijanie dwunożności.
+            Nasi przodkowie coraz częściej poruszali się
+            w pozycji wyprostowanej.
+        </p>
+
+        <p>
+            Zmiany obejmowały budowę miednicy, kręgosłupa,
+            stóp i kończyn dolnych. Ręce mogły być
+            wykorzystywane do przenoszenia pożywienia
+            i innych przedmiotów.
+        </p>
+
+        <div class="przodkowie-cytat">
+            Dwunożność była jedną z najważniejszych
+            zmian na drodze ewolucji człowieka.
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- AUSTRALOPITEKI -->
+
+<section class="przodkowie-australopiteki">
+
+    <p class="podtytul">KOLEJNY ETAP PRZYSTOSOWAŃ</p>
+
+    <h2>Australopiteki – coraz bliżej człowieka</h2>
+
+    <div class="australopiteki-uklad">
+
+        <div class="australopiteki-zdjecie">
+
+            <img src="img/australopithecus.jpg"
+            alt="Rekonstrukcja australopiteka">
+
+        </div>
+
+        <div class="australopiteki-tekst">
+
+            <p class="przodek-data">3,9–2,9 MLN LAT TEMU</p>
+
+            <h3>Australopithecus afarensis</h3>
+
+            <p>
+                Australopiteki były wczesnymi homininami,
+                które poruszały się na dwóch nogach.
+                Nadal jednak zachowywały zdolność
+                wspinania się po drzewach.
+            </p>
+
+            <p>
+                Miały niewielki mózg, długie kończyny górne
+                i budowę ciała przystosowaną do życia
+                zarówno na ziemi, jak i wśród drzew.
+            </p>
+
+        </div>
+
+    </div>
+
+
+    <div class="australopiteki-fakty">
+
+        <div class="fakt">
+            <span>01</span>
+            <h3>Dwunożność</h3>
+            <p>
+                Potrafiły sprawnie poruszać się
+                na dwóch nogach.
+            </p>
+        </div>
+
+        <div class="fakt">
+            <span>02</span>
+            <h3>Niewielki mózg</h3>
+            <p>
+                Ich mózg był znacznie mniejszy
+                niż mózg współczesnego człowieka.
+            </p>
+        </div>
+
+        <div class="fakt">
+            <span>03</span>
+            <h3>Wspinaczka</h3>
+            <p>
+                Zachowały cechy umożliwiające
+                wspinanie się po drzewach.
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- LUCY -->
+
+<section class="przodkowie-lucy">
+
+    <div class="lucy-zdjecie">
+
+        <img src="img/lucy.jpg"
+        alt="Rekonstrukcja Lucy">
+
+    </div>
+
+    <div class="lucy-tekst">
+
+        <p class="podtytul">SŁYNNE ODKRYCIE PALEONTOLOGICZNE</p>
+
+        <h2>Poznaj Lucy</h2>
+
+        <p>
+            W 1974 roku w Etiopii odkryto szczątki
+            samicy Australopithecus afarensis.
+            Nadano jej imię Lucy.
+        </p>
+
+        <p>
+            Jej szkielet zachował się w około
+            40 procentach. Dzięki temu naukowcy
+            mogli dokładniej zbadać budowę ciała
+            i sposób poruszania się australopiteków.
+        </p>
+
+        <div class="lucy-informacja">
+
+            <strong>3,2 mln lat</strong>
+
+            <span>Przybliżony wiek Lucy</span>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ŻYCIE CODZIENNE -->
+
+<section class="przodkowie-zycie">
+
+    <div class="przodkowie-zycie-naglowek">
+
+        <p class="podtytul">CODZIENNOŚĆ MILIONY LAT TEMU</p>
+
+        <h2>Jak wyglądało życie naszych przodków?</h2>
+
+        <p>
+            Warunki życia wymagały ciągłego przystosowywania
+            się do otoczenia i zdobywania pożywienia.
+        </p>
+
+    </div>
+
+    <div class="zycie-elementy">
+
+        <div class="zycie-element">
+
+            <img src="img/srodowisko.jpg"
+            alt="Afrykański krajobraz">
+
+            <div>
+                <h3>Środowisko</h3>
+                <p>
+                    Nasi przodkowie zamieszkiwali lasy,
+                    zarośla i tereny trawiaste Afryki.
+                </p>
+            </div>
+
+        </div>
+
+        <div class="zycie-element">
+
+            <img src="img/zywienie.jpg"
+            alt="Rośliny stanowiące pożywienie">
+
+            <div>
+                <h3>Pożywienie</h3>
+                <p>
+                    Ich dieta obejmowała owoce, liście,
+                    nasiona i inne dostępne rodzaje pokarmu.
+                </p>
+            </div>
+
+        </div>
+
+        <div class="zycie-element">
+
+            <img src="img/grupa.jpg"
+            alt="Grupa wczesnych homininów">
+
+            <div>
+                <h3>Życie w grupie</h3>
+                <p>
+                    Życie społeczne mogło ułatwiać
+                    zdobywanie pokarmu i ochronę.
+                </p>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- WAŻNA INFORMACJA -->
+
+<section class="przodkowie-ciekawostka">
+
+    <div class="ciekawostka-numer">!</div>
+
+    <div>
+        <p class="podtytul">WAŻNE DLA ZROZUMIENIA EWOLUCJI</p>
+
+        <h2>Ewolucja nie była prostą linią</h2>
+
+        <p>
+            Różne gatunki homininów żyły w tym samym czasie.
+            Nie wszystkie były bezpośrednimi przodkami
+            człowieka współczesnego. Ewolucja przypominała
+            rozgałęziające się drzewo, a nie prostą drogę.
+        </p>
+    </div>
+
+</section>
+
+
+<!-- PRZEJŚCIE DO KOLEJNEJ PODSTRONY -->
+
+<section class="przodkowie-koniec">
+
+    <p class="podtytul">CO BYŁO DALEJ?</p>
+
+    <h2>Narodziny rodzaju Homo</h2>
+
+    <p>
+        Kolejnym ważnym etapem ewolucji było pojawienie
+        się przedstawicieli rodzaju Homo. Rozwój mózgu,
+        narzędzi i nowych umiejętności rozpoczął
+        zupełnie nowy rozdział historii człowieka.
+    </p>
+
+    <a class="przycisk" href="rozwoj.html">
+        Poznaj kolejny etap ewolucji →
+    </a>
+
+</section>
+
+
+<!-- STOPKA -->
+
+<footer>
+    <p>Ewolucja człowieka</p>
+</footer>
+
+</body>
+</html>
